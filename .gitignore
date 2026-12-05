@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets: never commit keys
+.env
+.streamlit/secrets.toml
+
+# Raw API responses and logs (rebuilt by the pipeline)
+data/raw/
+data/*.log
+cache/
+
+# FIA regulations: downloaded from fia.com at runtime, not redistributed
+data/regulations/*.pdf
+data/regulations/chunks.json
+data/regulations/embeddings.npy
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db

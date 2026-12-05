@@ -1,0 +1,121 @@
+race_id,driver_key,team_at_race,position,laps_completed,points,status,gap_to_leader,race_time_s
+9472,VER,Red Bull Racing,1.0,57.0,26.0,Finished,0,5504.742
+9472,PER,Red Bull Racing,2.0,57.0,18.0,Finished,22.457,5527.199
+9472,SAI,Ferrari,3.0,57.0,15.0,Finished,25.11,5529.852
+9472,LEC,Ferrari,4.0,57.0,12.0,Finished,39.669,5544.411
+9472,RUS,Mercedes,5.0,57.0,10.0,Finished,46.788,5551.53
+9472,NOR,McLaren,6.0,57.0,8.0,Finished,48.458,5553.2
+9472,HAM,Mercedes,7.0,57.0,6.0,Finished,50.324,5555.066
+9472,PIA,McLaren,8.0,57.0,4.0,Finished,56.082,5560.824
+9472,ALO,Aston Martin,9.0,57.0,2.0,Finished,74.887,5579.629
+9472,STR,Aston Martin,10.0,57.0,1.0,Finished,93.216,5597.958
+9472,ZHO,Kick Sauber,11.0,56.0,0.0,Finished,+1 LAP,
+9472,MAG,Haas F1 Team,12.0,56.0,0.0,Finished,+1 LAP,
+9472,RIC,RB,13.0,56.0,0.0,Finished,+1 LAP,
+9472,TSU,RB,14.0,56.0,0.0,Finished,+1 LAP,
+9472,ALB,Williams,15.0,56.0,0.0,Finished,+1 LAP,
+9472,HUL,Haas F1 Team,16.0,56.0,0.0,Finished,+1 LAP,
+9472,OCO,Alpine,17.0,56.0,0.0,Finished,+1 LAP,
+9472,GAS,Alpine,18.0,56.0,0.0,Finished,+1 LAP,
+9472,BOT,Kick Sauber,19.0,56.0,0.0,Finished,+1 LAP,
+9472,SAR,Williams,20.0,55.0,0.0,Finished,+2 LAPS,
+9523,LEC,Ferrari,1.0,78.0,25.0,Finished,0,8595.554
+9523,PIA,McLaren,2.0,78.0,18.0,Finished,7.152,8602.706
+9523,SAI,Ferrari,3.0,78.0,15.0,Finished,7.585,8603.139
+9523,NOR,McLaren,4.0,78.0,12.0,Finished,8.65,8604.204
+9523,RUS,Mercedes,5.0,78.0,10.0,Finished,13.309,8608.863
+9523,VER,Red Bull Racing,6.0,78.0,8.0,Finished,13.853,8609.407
+9523,HAM,Mercedes,7.0,78.0,7.0,Finished,14.908,8610.462
+9523,TSU,RB,8.0,77.0,4.0,Finished,+1 LAP,
+9523,ALB,Williams,9.0,77.0,2.0,Finished,+1 LAP,
+9523,GAS,Alpine,10.0,77.0,1.0,Finished,+1 LAP,
+9523,ALO,Aston Martin,11.0,76.0,0.0,Finished,+2 LAPS,
+9523,RIC,RB,12.0,76.0,0.0,Finished,+2 LAPS,
+9523,BOT,Kick Sauber,13.0,76.0,0.0,Finished,+2 LAPS,
+9523,STR,Aston Martin,14.0,76.0,0.0,Finished,+2 LAPS,
+9523,SAR,Williams,15.0,76.0,0.0,Finished,+2 LAPS,
+9523,ZHO,Kick Sauber,16.0,76.0,0.0,Finished,+2 LAPS,
+9523,OCO,Alpine,,0.0,0.0,DNF,,
+9523,PER,Red Bull Racing,,0.0,0.0,DNF,,
+9523,HUL,Haas F1 Team,,0.0,0.0,DNF,,
+9523,MAG,Haas F1 Team,,0.0,0.0,DNF,,
+9558,HAM,Mercedes,1.0,52.0,25.0,Finished,0,4947.059
+9558,VER,Red Bull Racing,2.0,52.0,18.0,Finished,1.465,4948.524
+9558,NOR,McLaren,3.0,52.0,15.0,Finished,7.547,4954.606
+9558,PIA,McLaren,4.0,52.0,12.0,Finished,12.429,4959.488
+9558,SAI,Ferrari,5.0,52.0,11.0,Finished,47.318,4994.377
+9558,HUL,Haas F1 Team,6.0,52.0,8.0,Finished,55.722,5002.781
+9558,STR,Aston Martin,7.0,52.0,6.0,Finished,56.569,5003.628
+9558,ALO,Aston Martin,8.0,52.0,4.0,Finished,63.577,5010.636
+9558,ALB,Williams,9.0,52.0,2.0,Finished,68.387,5015.446
+9558,TSU,RB,10.0,52.0,1.0,Finished,79.303,5026.362
+9558,SAR,Williams,11.0,52.0,0.0,Finished,88.96,5036.019
+9558,MAG,Haas F1 Team,12.0,52.0,0.0,Finished,90.153,5037.212
+9558,RIC,RB,13.0,51.0,0.0,Finished,+1 LAP,
+9558,LEC,Ferrari,14.0,51.0,0.0,Finished,+1 LAP,
+9558,BOT,Kick Sauber,15.0,51.0,0.0,Finished,+1 LAP,
+9558,OCO,Alpine,16.0,50.0,0.0,Finished,+2 LAPS,
+9558,PER,Red Bull Racing,17.0,50.0,0.0,Finished,+2 LAPS,
+9558,ZHO,Kick Sauber,18.0,50.0,0.0,Finished,+2 LAPS,
+9558,RUS,Mercedes,,33.0,0.0,DNF,,
+9558,GAS,Alpine,,0.0,0.0,DNS,,
+9590,LEC,Ferrari,1.0,53.0,25.0,Finished,0,4480.727
+9590,PIA,McLaren,2.0,53.0,18.0,Finished,2.664,4483.391
+9590,NOR,McLaren,3.0,53.0,16.0,Finished,6.153,4486.88
+9590,SAI,Ferrari,4.0,53.0,12.0,Finished,15.621,4496.348
+9590,HAM,Mercedes,5.0,53.0,10.0,Finished,22.82,4503.547
+9590,VER,Red Bull Racing,6.0,53.0,8.0,Finished,37.932,4518.659
+9590,RUS,Mercedes,7.0,53.0,6.0,Finished,39.715,4520.442
+9590,PER,Red Bull Racing,8.0,53.0,4.0,Finished,54.148,4534.875
+9590,ALB,Williams,9.0,53.0,2.0,Finished,67.456,4548.183
+9590,MAG,Haas F1 Team,10.0,53.0,1.0,Finished,68.302,4549.029
+9590,ALO,Aston Martin,11.0,53.0,0.0,Finished,68.495,4549.222
+9590,COL,Williams,12.0,53.0,0.0,Finished,81.308,4562.035
+9590,RIC,RB,13.0,53.0,0.0,Finished,93.452,4574.179
+9590,OCO,Alpine,14.0,52.0,0.0,Finished,+1 LAP,
+9590,GAS,Alpine,15.0,52.0,0.0,Finished,+1 LAP,
+9590,BOT,Kick Sauber,16.0,52.0,0.0,Finished,+1 LAP,
+9590,HUL,Haas F1 Team,17.0,52.0,0.0,Finished,+1 LAP,
+9590,ZHO,Kick Sauber,18.0,52.0,0.0,Finished,+1 LAP,
+9590,STR,Aston Martin,19.0,52.0,0.0,Finished,+1 LAP,
+9590,TSU,RB,,7.0,0.0,DNF,,
+9636,VER,Red Bull Racing,1.0,69.0,26.0,Finished,0.0,7614.43
+9636,OCO,Alpine,2.0,69.0,18.0,Finished,19.477,7633.907
+9636,GAS,Alpine,3.0,69.0,15.0,Finished,22.532,7636.962
+9636,RUS,Mercedes,4.0,69.0,12.0,Finished,23.265,7637.695
+9636,LEC,Ferrari,5.0,69.0,10.0,Finished,30.177,7644.607
+9636,NOR,McLaren,6.0,69.0,8.0,Finished,31.372,7645.802
+9636,TSU,RB,7.0,69.0,6.0,Finished,42.056,7656.486
+9636,PIA,McLaren,8.0,69.0,4.0,Finished,44.943,7659.373
+9636,LAW,RB,9.0,69.0,2.0,Finished,50.452,7664.882
+9636,HAM,Mercedes,10.0,69.0,1.0,Finished,50.753,7665.183
+9636,PER,Red Bull Racing,11.0,69.0,0.0,Finished,51.531,7665.961
+9636,BEA,Haas F1 Team,12.0,69.0,0.0,Finished,57.085,7671.515
+9636,BOT,Kick Sauber,13.0,69.0,0.0,Finished,63.588,7678.018
+9636,ALO,Aston Martin,14.0,69.0,0.0,Finished,78.049,7692.479
+9636,ZHO,Kick Sauber,15.0,69.0,0.0,Finished,79.649,7694.079
+9636,SAI,Ferrari,,38.0,0.0,DNF,,
+9636,COL,Williams,,30.0,0.0,DNF,,
+9636,ALB,Williams,,0.0,0.0,DNS,,
+9636,STR,Aston Martin,,0.0,0.0,DNS,,
+9636,HUL,Haas F1 Team,,,0.0,DSQ,,
+9662,NOR,McLaren,1.0,58.0,25.0,Finished,0,5193.291
+9662,SAI,Ferrari,2.0,58.0,18.0,Finished,5.832,5199.123
+9662,LEC,Ferrari,3.0,58.0,15.0,Finished,31.928,5225.219
+9662,HAM,Mercedes,4.0,58.0,12.0,Finished,36.483,5229.774
+9662,RUS,Mercedes,5.0,58.0,10.0,Finished,37.538,5230.829
+9662,VER,Red Bull Racing,6.0,58.0,8.0,Finished,49.847,5243.138
+9662,GAS,Alpine,7.0,58.0,6.0,Finished,72.56,5265.851
+9662,HUL,Haas F1 Team,8.0,58.0,4.0,Finished,75.554,5268.845
+9662,ALO,Aston Martin,9.0,58.0,2.0,Finished,82.373,5275.664
+9662,PIA,McLaren,10.0,58.0,1.0,Finished,83.821,5277.112
+9662,ALB,Williams,11.0,57.0,0.0,Finished,+1 LAP,
+9662,TSU,RB,12.0,57.0,0.0,Finished,+1 LAP,
+9662,ZHO,Kick Sauber,13.0,57.0,0.0,Finished,+1 LAP,
+9662,STR,Aston Martin,14.0,57.0,0.0,Finished,+1 LAP,
+9662,DOO,Alpine,15.0,57.0,0.0,Finished,+1 LAP,
+9662,MAG,Haas F1 Team,16.0,57.0,0.0,Finished,+1 LAP,
+9662,LAW,RB,17.0,55.0,0.0,DNF,,
+9662,BOT,Kick Sauber,,30.0,0.0,DNF,,
+9662,COL,Williams,,26.0,0.0,DNF,,
+9662,PER,Red Bull Racing,,0.0,0.0,DNF,,

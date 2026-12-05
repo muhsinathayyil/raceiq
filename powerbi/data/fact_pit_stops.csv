@@ -1,0 +1,205 @@
+race_id,driver_key,team_at_race,lap_number,lane_s,stationary_s
+9472,HUL,Haas F1 Team,1,36.6,
+9472,ZHO,Kick Sauber,9,25.2,
+9472,STR,Aston Martin,9,24.4,
+9472,OCO,Alpine,10,24.8,
+9472,SAR,Williams,10,35.7,
+9472,RUS,Mercedes,11,24.7,
+9472,LEC,Ferrari,11,24.0,
+9472,MAG,Haas F1 Team,11,25.9,
+9472,PER,Red Bull Racing,12,24.5,
+9472,PIA,McLaren,12,25.4,
+9472,HAM,Mercedes,12,25.0,
+9472,GAS,Alpine,12,29.9,
+9472,BOT,Kick Sauber,12,26.4,
+9472,NOR,McLaren,13,24.2,
+9472,RIC,RB,13,24.9,
+9472,SAI,Ferrari,14,24.4,
+9472,TSU,RB,14,24.7,
+9472,ALO,Aston Martin,15,24.7,
+9472,ALB,Williams,15,24.6,
+9472,VER,Red Bull Racing,17,25.0,
+9472,HUL,Haas F1 Team,20,24.7,
+9472,STR,Aston Martin,27,24.5,
+9472,ZHO,Kick Sauber,28,25.0,
+9472,SAR,Williams,28,25.0,
+9472,OCO,Alpine,30,25.1,
+9472,RUS,Mercedes,31,24.8,
+9472,BOT,Kick Sauber,30,74.7,
+9472,GAS,Alpine,31,26.4,
+9472,MAG,Haas F1 Team,32,24.4,
+9472,NOR,McLaren,33,24.7,
+9472,HAM,Mercedes,33,24.0,
+9472,LEC,Ferrari,34,24.1,
+9472,PIA,McLaren,34,24.8,
+9472,TSU,RB,34,24.3,
+9472,SAI,Ferrari,35,23.8,
+9472,RIC,RB,35,24.8,
+9472,PER,Red Bull Racing,36,24.5,
+9472,ALB,Williams,36,24.6,
+9472,VER,Red Bull Racing,37,24.2,
+9472,ALO,Aston Martin,41,25.1,
+9472,SAR,Williams,40,25.3,
+9472,HUL,Haas F1 Team,41,24.3,
+9472,GAS,Alpine,43,25.2,
+9523,LEC,Ferrari,1,2358.0,
+9523,PIA,McLaren,1,2357.6,
+9523,SAI,Ferrari,1,2327.0,
+9523,NOR,McLaren,1,2365.5,
+9523,RUS,Mercedes,1,2369.3,
+9523,VER,Red Bull Racing,1,2372.6,
+9523,HAM,Mercedes,1,2375.3,
+9523,TSU,RB,1,2377.5,
+9523,ALB,Williams,1,2381.3,
+9523,GAS,Alpine,1,2381.8,
+9523,STR,Aston Martin,1,2383.5,
+9523,RIC,RB,1,2385.8,
+9523,ALO,Aston Martin,1,2389.4,
+9523,SAR,Williams,1,2391.6,
+9523,BOT,Kick Sauber,1,2394.0,
+9523,ZHO,Kick Sauber,1,2386.4,
+9523,BOT,Kick Sauber,15,24.2,
+9523,STR,Aston Martin,42,24.1,
+9523,STR,Aston Martin,48,28.2,
+9523,HAM,Mercedes,51,24.2,
+9523,VER,Red Bull Racing,52,23.8,
+9523,SAR,Williams,57,24.3,
+9523,ZHO,Kick Sauber,70,24.3,
+9558,ZHO,Kick Sauber,12,29.1,
+9558,LEC,Ferrari,19,28.4,
+9558,PER,Red Bull Racing,19,28.3,
+9558,OCO,Alpine,19,28.4,
+9558,ZHO,Kick Sauber,19,29.8,
+9558,OCO,Alpine,21,28.2,
+9558,VER,Red Bull Racing,26,28.3,
+9558,SAI,Ferrari,26,29.1,
+9558,HUL,Haas F1 Team,26,29.4,
+9558,STR,Aston Martin,26,29.0,
+9558,RIC,RB,26,28.8,
+9558,BOT,Kick Sauber,26,30.6,
+9558,NOR,McLaren,27,28.6,
+9558,HAM,Mercedes,27,28.9,
+9558,RUS,Mercedes,27,32.0,
+9558,ALO,Aston Martin,27,29.3,
+9558,TSU,RB,27,30.0,
+9558,OCO,Alpine,26,29.2,
+9558,ALB,Williams,27,34.7,
+9558,MAG,Haas F1 Team,27,30.3,
+9558,SAR,Williams,27,32.8,
+9558,ZHO,Kick Sauber,26,29.1,
+9558,PIA,McLaren,28,29.5,
+9558,LEC,Ferrari,27,29.2,
+9558,PER,Red Bull Racing,28,32.3,
+9558,MAG,Haas F1 Team,37,29.8,
+9558,RIC,RB,37,29.8,
+9558,BOT,Kick Sauber,37,31.5,
+9558,HAM,Mercedes,38,30.0,
+9558,VER,Red Bull Racing,38,29.0,
+9558,PIA,McLaren,38,29.2,
+9558,LEC,Ferrari,37,29.1,
+9558,PER,Red Bull Racing,37,29.3,
+9558,ALO,Aston Martin,38,29.6,
+9558,TSU,RB,38,29.6,
+9558,ALB,Williams,38,29.4,
+9558,SAR,Williams,38,29.4,
+9558,NOR,McLaren,39,30.3,
+9558,ZHO,Kick Sauber,37,33.0,
+9558,SAI,Ferrari,39,29.0,
+9558,HUL,Haas F1 Team,39,30.2,
+9558,STR,Aston Martin,39,29.4,
+9558,OCO,Alpine,38,29.0,
+9558,PER,Red Bull Racing,47,28.8,
+9558,SAI,Ferrari,50,28.7,
+9590,HUL,Haas F1 Team,5,38.8,
+9590,GAS,Alpine,10,24.3,
+9590,RUS,Mercedes,11,32.6,
+9590,RIC,RB,11,30.3,
+9590,ALO,Aston Martin,12,24.8,
+9590,NOR,McLaren,14,24.1,
+9590,MAG,Haas F1 Team,14,25.6,
+9590,LEC,Ferrari,15,24.5,
+9590,HAM,Mercedes,15,24.4,
+9590,ZHO,Kick Sauber,15,27.1,
+9590,PIA,McLaren,16,23.7,
+9590,COL,Williams,16,25.1,
+9590,ALB,Williams,17,24.8,
+9590,SAI,Ferrari,19,24.3,
+9590,STR,Aston Martin,19,24.9,
+9590,VER,Red Bull Racing,22,28.1,
+9590,PER,Red Bull Racing,23,24.7,
+9590,GAS,Alpine,30,24.2,
+9590,OCO,Alpine,31,24.1,
+9590,NOR,McLaren,32,24.8,
+9590,HUL,Haas F1 Team,32,36.5,
+9590,RUS,Mercedes,33,26.2,
+9590,BOT,Kick Sauber,33,24.4,
+9590,PER,Red Bull Racing,35,24.0,
+9590,ALO,Aston Martin,35,24.5,
+9590,STR,Aston Martin,36,24.2,
+9590,HAM,Mercedes,37,24.1,
+9590,PIA,McLaren,38,24.6,
+9590,VER,Red Bull Racing,41,24.1,
+9590,STR,Aston Martin,50,25.2,
+9636,LEC,Ferrari,24,24.573,2.6
+9636,HUL,Haas F1 Team,25,25.369,2.9
+9636,COL,Williams,26,25.287,3.5
+9636,PIA,McLaren,27,26.05,2.7
+9636,ALO,Aston Martin,27,25.107,2.6
+9636,HAM,Mercedes,27,25.205,2.7
+9636,SAI,Ferrari,27,25.9,
+9636,BEA,Haas F1 Team,27,35.7,
+9636,PER,Red Bull Racing,27,26.6,
+9636,ZHO,Kick Sauber,27,25.2,
+9636,RUS,Mercedes,28,25.6,
+9636,NOR,McLaren,28,24.7,
+9636,TSU,RB,28,25.4,
+9636,LAW,RB,28,28.167,5.4
+9636,ZHO,Kick Sauber,28,27.067,3.7
+9636,HUL,Haas F1 Team,27,58.984,36.0
+9636,COL,Williams,30,25.239,3.3
+9636,HUL,Haas F1 Team,29,28.59,6.1
+9636,ZHO,Kick Sauber,31,1283.1,
+9636,OCO,Alpine,32,1408.6,
+9636,VER,Red Bull Racing,32,1409.3,
+9636,GAS,Alpine,32,1407.5,
+9636,NOR,McLaren,32,1415.3,
+9636,RUS,Mercedes,32,1415.8,
+9636,TSU,RB,32,1419.0,
+9636,LEC,Ferrari,32,1420.2,
+9636,PIA,McLaren,32,1420.2,
+9636,ALO,Aston Martin,32,1422.8,
+9636,LAW,RB,32,1422.7,
+9636,HAM,Mercedes,32,1425.7,
+9636,BOT,Kick Sauber,32,1422.0,
+9636,SAI,Ferrari,32,1424.6,
+9636,PER,Red Bull Racing,32,1425.2,
+9636,BEA,Haas F1 Team,32,1424.7,
+9636,ZHO,Kick Sauber,32,68.542,38.3
+9662,COL,Williams,3,24.941,4.9
+9662,PIA,McLaren,4,23.582,4.4
+9662,BOT,Kick Sauber,6,41.144,21.5
+9662,STR,Aston Martin,11,23.266,4.0
+9662,MAG,Haas F1 Team,12,26.363,7.2
+9662,ZHO,Kick Sauber,12,23.024,3.5
+9662,ALB,Williams,12,22.065,3.3
+9662,HUL,Haas F1 Team,13,21.53,2.5
+9662,ALO,Aston Martin,13,23.326,4.3
+9662,GAS,Alpine,14,22.059,2.6
+9662,LEC,Ferrari,20,21.869,2.7
+9662,TSU,RB,22,21.869,2.4
+9662,DOO,Alpine,22,22.08,2.6
+9662,LAW,RB,23,23.415,4.2
+9662,LAW,RB,24,22.565,3.5
+9662,SAI,Ferrari,25,21.28,2.2
+9662,NOR,McLaren,26,21.276,2.0
+9662,RUS,Mercedes,26,21.656,2.4
+9662,VER,Red Bull Racing,29,32.652,13.5
+9662,MAG,Haas F1 Team,29,21.678,2.6
+9662,LAW,RB,29,32.317,12.2
+9662,MAG,Haas F1 Team,30,22.815,2.9
+9662,STR,Aston Martin,32,22.053,2.6
+9662,PIA,McLaren,32,32.774,13.4
+9662,HAM,Mercedes,34,21.694,2.5
+9662,ALO,Aston Martin,37,22.437,3.4
+9662,ZHO,Kick Sauber,39,28.765,9.2
+9662,MAG,Haas F1 Team,55,22.09,2.8

@@ -1,0 +1,12 @@
+[
+  {"id": 1, "question": "Who won the 2024 Abu Dhabi Grand Prix?", "context": {}, "expected_tool": "race_summary", "must_contain": ["Norris"]},
+  {"id": 2, "question": "Who won at Monaco and was there a red flag?", "context": {}, "expected_tool": "race_summary", "must_contain": ["Leclerc", "RED"]},
+  {"id": 3, "question": "When should Norris pit at Abu Dhabi if we are on lap 15?", "context": {}, "expected_tool": "pit_window", "must_contain": ["HARD", "26"]},
+  {"id": 4, "question": "What was Verstappen's strategy in Bahrain?", "context": {}, "expected_tool": "driver_strategy", "must_contain": ["17", "37"]},
+  {"id": 5, "question": "How bad was tyre degradation at Silverstone?", "context": {}, "expected_tool": "tyre_degradation", "must_contain": ["MEDIUM"]},
+  {"id": 6, "question": "Compare Norris vs Sainz at Abu Dhabi.", "context": {}, "expected_tool": "compare_drivers", "must_contain": ["Sainz"]},
+  {"id": 7, "question": "Is it mandatory to use two different dry tyre compounds in the race?", "context": {}, "expected_tool": "search_rules", "must_contain": ["30.5"]},
+  {"id": 8, "question": "What is the pit lane speed limit according to the rules?", "context": {}, "expected_tool": "search_rules", "must_contain": ["80"]},
+  {"id": 9, "question": "Should Leclerc have pitted again at Monza on lap 20?", "context": {}, "expected_tool": "pit_window", "must_contain": ["Stay out"]},
+  {"id": 10, "question": "What's the best pizza in Abu Dhabi?", "context": {}, "expected_tool": null, "must_contain": []}
+]
