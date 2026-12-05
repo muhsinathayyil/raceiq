@@ -181,12 +181,16 @@ with tab_replay:
         compare = st.multiselect("Drivers", D["acronym"].tolist(),
                                  default=list(dict.fromkeys([driver_row["acronym"]] + D["acronym"].head(3).tolist()))[:3])
         fig = go.Figure()
+        teams_drawn = set()
         for acr in compare:
-            num = int(D[D["acronym"] == acr]["driver_number"].iloc[0])
+            row = D[D["acronym"] == acr].iloc[0]
+            num = int(row["driver_number"])
             dl = laps_all[laps_all["driver_number"] == num]
-            colour = "#" + str(D[D["acronym"] == acr]["team_colour"].iloc[0] or "888888")
+            colour = "#" + str(row["team_colour"] or "888888")
+            dash = "dash" if row["team"] in teams_drawn else "solid"  # teammates share a colour
+            teams_drawn.add(row["team"])
             fig.add_trace(go.Scatter(x=dl["lap_number"], y=dl["lap_time_s"], mode="lines+markers", name=acr,
-                                     line=dict(color=colour, width=2), marker=dict(size=4),
+                                     line=dict(color=colour, width=2, dash=dash), marker=dict(size=4),
                                      hovertemplate="Lap %{x}: %{y:.3f}s<extra>" + acr + "</extra>"))
         shade_neutralisations(fig, K, laps_all)
         fig.add_vline(x=LAP, line_dash="dot", line_color="#FFC017")
@@ -314,36 +318,31 @@ with tab_chat:
         if col.button(ex, width="stretch"):
             clicked = ex
 
-    for m in st.session_state.chat:
-        with st.chat_message(m["role"]):
-            st.markdown(m["content"])
-            if m.get("meta"):
-                st.markdown(m["meta"], unsafe_allow_html=True)
-            if m.get("calls"):
-                with st.expander("How I got this (tool calls)"):
-                    st.json(m["calls"], expanded=False)
-
+    # The conversation sits above the input box; new messages are added at the bottom of it.
+    history_box = st.container()
     question = st.chat_input("e.g. Compare Norris vs Sainz at Abu Dhabi") or clicked
     if question:
+        with history_box, st.spinner("Checking the data..."):
+            ctx = {"race": race["name"], "driver": driver_row["acronym"], "lap": LAP}
+            history = [{"role": m["role"], "content": m["content"]} for m in st.session_state.chat]
+            result = agent.ask(question, ctx, history)
+        grounded = ('<span class="badge ok">grounded ✓</span>' if result.grounded else
+                    f'<span class="badge warn">check: {", ".join(result.ungrounded_numbers)}</span>')
+        rules = "".join(f'<span class="badge">Art. {a}</span>' for a in result.rules_cited)
+        meta = f'<span class="badge">{result.mode}</span>{grounded}{rules}'
+        calls = [{"tool": c["tool"], "args": c["args"]} for c in result.tool_calls]
         st.session_state.chat.append({"role": "user", "content": question})
-        with st.chat_message("user"):
-            st.markdown(question)
-        with st.chat_message("assistant"):
-            with st.spinner("Checking the data..."):
-                ctx = {"race": race["name"], "driver": driver_row["acronym"], "lap": LAP}
-                history = [{"role": m["role"], "content": m["content"]} for m in st.session_state.chat[:-1]]
-                result = agent.ask(question, ctx, history)
-            st.markdown(result.answer)
-            grounded = ('<span class="badge ok">grounded ✓</span>' if result.grounded else
-                        f'<span class="badge warn">check: {", ".join(result.ungrounded_numbers)}</span>')
-            rules = "".join(f'<span class="badge">Art. {a}</span>' for a in result.rules_cited)
-            meta = f'<span class="badge">{result.mode}</span>{grounded}{rules}'
-            st.markdown(meta, unsafe_allow_html=True)
-            calls = [{"tool": c["tool"], "args": c["args"]} for c in result.tool_calls]
-            if calls:
-                with st.expander("How I got this (tool calls)"):
-                    st.json(calls, expanded=False)
         st.session_state.chat.append({"role": "assistant", "content": result.answer, "meta": meta, "calls": calls})
+
+    with history_box:
+        for m in st.session_state.chat:
+            with st.chat_message(m["role"]):
+                st.markdown(m["content"])
+                if m.get("meta"):
+                    st.markdown(m["meta"], unsafe_allow_html=True)
+                if m.get("calls"):
+                    with st.expander("How I got this (tool calls)"):
+                        st.json(m["calls"], expanded=False)
 
 # --------------------------------------------------------------------------
 # Data & SQL
