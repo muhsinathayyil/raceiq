@@ -1,0 +1,178 @@
+race_id,driver_key,team_at_race,stop_number,conditions,decision_lap,compound_before,tyre_age_at_decision,actual_stop_lap,actual_new_compound,model_says,model_best_lap,window_start,window_end,model_compound,laps_vs_model,in_window
+9472,VER,Red Bull Racing,1,Green flag,7,SOFT,9,17,HARD,Pit,23,21,26,HARD,-6,0
+9472,VER,Red Bull Racing,2,Green flag,27,HARD,9,37,SOFT,Pit,37,35,40,HARD,0,1
+9472,SAR,Williams,1,Green flag,2,SOFT,1,10,HARD,Pit,25,22,28,HARD,-15,0
+9472,SAR,Williams,2,Green flag,18,HARD,7,28,HARD,Pit,34,31,37,HARD,-6,0
+9472,SAR,Williams,3,Green flag,30,HARD,1,40,SOFT,Stay out,,,,,,0
+9472,RIC,RB,1,Green flag,3,SOFT,5,13,HARD,Pit,23,21,26,HARD,-10,0
+9472,RIC,RB,2,Green flag,25,HARD,11,35,SOFT,Pit,35,33,38,HARD,0,1
+9472,NOR,McLaren,1,Green flag,3,SOFT,5,13,HARD,Pit,23,21,26,HARD,-10,0
+9472,NOR,McLaren,2,Green flag,23,HARD,9,33,HARD,Pit,35,33,38,HARD,-2,1
+9472,GAS,Alpine,1,Green flag,2,SOFT,1,12,HARD,Pit,25,22,28,HARD,-13,0
+9472,GAS,Alpine,2,Green flag,21,HARD,8,31,HARD,Pit,35,32,38,HARD,-4,0
+9472,GAS,Alpine,3,Green flag,33,HARD,1,43,SOFT,Stay out,,,,,,0
+9472,PER,Red Bull Racing,1,Green flag,2,SOFT,4,12,HARD,Pit,23,21,26,HARD,-11,0
+9472,PER,Red Bull Racing,2,Green flag,26,HARD,13,36,SOFT,Pit,35,32,38,HARD,1,1
+9472,ALO,Aston Martin,1,Green flag,5,SOFT,7,15,HARD,Pit,23,21,26,HARD,-8,0
+9472,ALO,Aston Martin,2,Green flag,31,HARD,15,41,HARD,Pit,36,34,39,HARD,5,0
+9472,LEC,Ferrari,1,Green flag,2,SOFT,4,11,HARD,Pit,23,21,26,HARD,-12,0
+9472,LEC,Ferrari,2,Green flag,24,HARD,12,34,HARD,Pit,34,32,37,HARD,0,1
+9472,STR,Aston Martin,1,Green flag,2,SOFT,1,9,HARD,Pit,25,22,28,HARD,-16,0
+9472,STR,Aston Martin,2,Green flag,17,HARD,7,27,HARD,Pit,33,31,36,HARD,-6,0
+9472,MAG,Haas F1 Team,1,Green flag,2,SOFT,1,11,HARD,Pit,25,22,28,HARD,-14,0
+9472,MAG,Haas F1 Team,2,Green flag,22,HARD,10,32,HARD,Pit,34,32,37,HARD,-2,1
+9472,TSU,RB,1,Green flag,4,SOFT,3,14,HARD,Pit,25,22,28,HARD,-11,0
+9472,TSU,RB,2,Green flag,24,HARD,9,34,HARD,Pit,36,33,39,HARD,-2,1
+9472,ALB,Williams,1,Green flag,5,SOFT,4,15,HARD,Pit,25,22,28,HARD,-10,0
+9472,ALB,Williams,2,Green flag,26,HARD,10,36,HARD,Pit,36,34,39,HARD,0,1
+9472,ZHO,Kick Sauber,1,Green flag,2,SOFT,1,9,HARD,Pit,25,22,28,HARD,-16,0
+9472,ZHO,Kick Sauber,2,Green flag,18,HARD,8,28,HARD,Pit,33,31,36,HARD,-5,0
+9472,HUL,Haas F1 Team,1,Early (lap 1-2),1,SOFT,0,1,HARD,Pit,25,22,28,HARD,-24,0
+9472,HUL,Haas F1 Team,2,Green flag,10,HARD,8,20,HARD,Pit,29,27,32,HARD,-9,0
+9472,HUL,Haas F1 Team,3,Green flag,31,HARD,10,41,SOFT,Pit,39,36,42,HARD,2,1
+9472,OCO,Alpine,1,Green flag,2,SOFT,1,10,HARD,Pit,25,22,28,HARD,-15,0
+9472,OCO,Alpine,2,Green flag,20,HARD,9,30,HARD,Pit,34,31,37,HARD,-4,0
+9472,HAM,Mercedes,1,Green flag,2,SOFT,4,12,HARD,Pit,23,21,26,HARD,-11,0
+9472,HAM,Mercedes,2,Green flag,23,HARD,10,33,HARD,Pit,35,32,38,HARD,-2,1
+9472,SAI,Ferrari,1,Green flag,4,SOFT,6,14,HARD,Pit,23,21,26,HARD,-9,0
+9472,SAI,Ferrari,2,Green flag,25,HARD,10,35,HARD,Pit,36,33,39,HARD,-1,1
+9472,RUS,Mercedes,1,Green flag,2,SOFT,4,11,HARD,Pit,23,21,26,HARD,-12,0
+9472,RUS,Mercedes,2,Green flag,21,HARD,9,31,HARD,Pit,34,32,37,HARD,-3,0
+9472,BOT,Kick Sauber,1,Green flag,2,SOFT,1,12,HARD,Pit,25,22,28,HARD,-13,0
+9472,BOT,Kick Sauber,2,Green flag,20,HARD,7,30,HARD,Pit,35,32,38,HARD,-5,0
+9472,PIA,McLaren,1,Green flag,2,SOFT,4,12,HARD,Pit,23,21,26,HARD,-11,0
+9472,PIA,McLaren,2,Green flag,24,HARD,11,34,HARD,Pit,35,32,38,HARD,-1,1
+9523,VER,Red Bull Racing,1,Early (lap 1-2),1,MEDIUM,0,1,HARD,Pit,1,1,2,HARD,0,1
+9523,VER,Red Bull Racing,2,Green flag,52,HARD,1,52,,Stay out,,,,,,0
+9523,SAR,Williams,1,Early (lap 1-2),1,HARD,1,1,MEDIUM,Pit,67,63,72,SOFT,-66,0
+9523,SAR,Williams,2,Green flag,57,MEDIUM,0,57,,Stay out,,,,,,0
+9523,RIC,RB,1,Early (lap 1-2),1,HARD,1,1,,Stay out,,,,,,0
+9523,NOR,McLaren,1,Early (lap 1-2),1,HARD,1,1,,Stay out,,,,,,0
+9523,GAS,Alpine,1,Early (lap 1-2),1,MEDIUM,0,1,,Pit,1,1,2,HARD,0,1
+9523,ALO,Aston Martin,1,Early (lap 1-2),1,MEDIUM,1,1,,Pit,1,1,2,HARD,0,1
+9523,LEC,Ferrari,1,Early (lap 1-2),1,HARD,0,1,,Stay out,,,,,,0
+9523,STR,Aston Martin,1,Early (lap 1-2),1,MEDIUM,1,1,HARD,Pit,1,1,2,HARD,0,1
+9523,STR,Aston Martin,2,Green flag,42,HARD,2,42,SOFT,Stay out,,,,,,0
+9523,STR,Aston Martin,3,Green flag,48,SOFT,0,48,,Pit,56,52,61,HARD,-8,0
+9523,TSU,RB,1,Early (lap 1-2),1,HARD,1,1,,Stay out,,,,,,0
+9523,ALB,Williams,1,Early (lap 1-2),1,HARD,0,1,,Stay out,,,,,,0
+9523,ZHO,Kick Sauber,1,Early (lap 1-2),1,HARD,0,1,SOFT,Stay out,,,,,,0
+9523,ZHO,Kick Sauber,2,Green flag,70,SOFT,0,70,,Stay out,,,,,,0
+9523,HAM,Mercedes,1,Early (lap 1-2),1,MEDIUM,0,1,HARD,Pit,1,1,2,HARD,0,1
+9523,HAM,Mercedes,2,Green flag,51,HARD,1,51,,Stay out,,,,,,0
+9523,SAI,Ferrari,1,Early (lap 1-2),1,HARD,0,1,,Stay out,,,,,,0
+9523,RUS,Mercedes,1,Early (lap 1-2),1,MEDIUM,0,1,,Pit,1,1,2,HARD,0,1
+9523,BOT,Kick Sauber,1,Early (lap 1-2),1,MEDIUM,0,1,HARD,Pit,1,1,2,HARD,0,1
+9523,BOT,Kick Sauber,2,Green flag,15,HARD,1,15,,Stay out,,,,,,0
+9523,PIA,McLaren,1,Early (lap 1-2),1,HARD,1,1,,Stay out,,,,,,0
+9558,VER,Red Bull Racing,1,Green flag,16,MEDIUM,15,26,INTERMEDIATE,Pit,16,16,16,HARD,10,0
+9558,SAR,Williams,1,Green flag,17,MEDIUM,16,27,INTERMEDIATE,Pit,17,17,17,HARD,10,0
+9558,RIC,RB,1,Green flag,16,MEDIUM,15,26,INTERMEDIATE,Pit,16,16,16,HARD,10,0
+9558,NOR,McLaren,1,Green flag,17,MEDIUM,16,27,INTERMEDIATE,Pit,17,17,17,HARD,10,0
+9558,PER,Red Bull Racing,1,Green flag,9,HARD,8,19,INTERMEDIATE,Pit,47,44,51,MEDIUM,-28,0
+9558,PER,Red Bull Racing,4,Green flag,39,MEDIUM,1,47,SOFT,Stay out,,,,,,0
+9558,ALO,Aston Martin,1,Green flag,17,MEDIUM,16,27,INTERMEDIATE,Pit,17,17,17,HARD,10,0
+9558,LEC,Ferrari,1,Green flag,9,MEDIUM,8,19,INTERMEDIATE,Pit,9,9,10,HARD,10,0
+9558,STR,Aston Martin,1,Green flag,16,MEDIUM,15,26,INTERMEDIATE,Pit,16,16,16,HARD,10,0
+9558,MAG,Haas F1 Team,1,Green flag,17,MEDIUM,16,27,INTERMEDIATE,Pit,17,17,17,HARD,10,0
+9558,TSU,RB,1,Green flag,17,MEDIUM,16,27,INTERMEDIATE,Pit,17,17,17,HARD,10,0
+9558,ALB,Williams,1,Green flag,17,MEDIUM,16,27,INTERMEDIATE,Pit,17,17,17,HARD,10,0
+9558,ZHO,Kick Sauber,1,Green flag,2,SOFT,1,12,MEDIUM,Pit,4,2,8,HARD,8,0
+9558,ZHO,Kick Sauber,2,Green flag,14,MEDIUM,1,19,INTERMEDIATE,Pit,16,14,19,HARD,3,1
+9558,HUL,Haas F1 Team,1,Green flag,16,MEDIUM,15,26,INTERMEDIATE,Pit,16,16,16,HARD,10,0
+9558,OCO,Alpine,1,Green flag,9,SOFT,8,19,INTERMEDIATE,Pit,9,9,10,HARD,10,0
+9558,OCO,Alpine,3,Green flag,23,MEDIUM,1,26,INTERMEDIATE,Pit,24,23,27,HARD,2,1
+9558,HAM,Mercedes,1,Green flag,17,MEDIUM,16,27,INTERMEDIATE,Pit,17,17,17,HARD,10,0
+9558,SAI,Ferrari,1,Green flag,16,MEDIUM,15,26,INTERMEDIATE,Pit,16,16,16,HARD,10,0
+9558,SAI,Ferrari,3,Green flag,41,HARD,1,50,SOFT,Stay out,,,,,,0
+9558,RUS,Mercedes,1,Green flag,17,MEDIUM,16,27,INTERMEDIATE,Pit,17,17,17,HARD,10,0
+9558,BOT,Kick Sauber,1,Green flag,16,MEDIUM,15,26,INTERMEDIATE,Pit,16,16,16,HARD,10,0
+9558,PIA,McLaren,1,Green flag,18,MEDIUM,17,28,INTERMEDIATE,Pit,18,18,18,HARD,10,0
+9590,VER,Red Bull Racing,1,Green flag,12,HARD,11,22,HARD,Pit,26,22,31,MEDIUM,-4,1
+9590,VER,Red Bull Racing,2,Green flag,31,HARD,8,41,MEDIUM,Pit,41,36,46,MEDIUM,0,1
+9590,RIC,RB,1,Green flag,2,MEDIUM,1,11,HARD,Pit,28,23,32,HARD,-17,0
+9590,NOR,McLaren,1,Green flag,4,MEDIUM,3,14,HARD,Pit,27,23,32,HARD,-13,0
+9590,NOR,McLaren,2,Green flag,22,HARD,7,32,HARD,Stay out,,,,,,0
+9590,GAS,Alpine,1,Green flag,2,MEDIUM,1,10,HARD,Pit,28,23,32,HARD,-18,0
+9590,GAS,Alpine,2,Green flag,20,HARD,9,30,HARD,Stay out,,,,,,0
+9590,PER,Red Bull Racing,1,Green flag,13,HARD,12,23,HARD,Pit,26,22,31,MEDIUM,-3,1
+9590,PER,Red Bull Racing,2,Green flag,25,HARD,1,35,MEDIUM,Pit,42,37,47,MEDIUM,-7,0
+9590,ALO,Aston Martin,1,Green flag,2,MEDIUM,2,12,HARD,Pit,27,22,32,HARD,-15,0
+9590,ALO,Aston Martin,2,Green flag,25,HARD,13,35,HARD,Stay out,,,,,,0
+9590,LEC,Ferrari,1,Green flag,5,MEDIUM,4,15,HARD,Pit,28,23,32,HARD,-13,0
+9590,STR,Aston Martin,1,Green flag,9,HARD,9,19,HARD,Pit,26,21,31,MEDIUM,-7,0
+9590,STR,Aston Martin,2,Green flag,26,HARD,8,36,MEDIUM,Pit,38,33,43,MEDIUM,-2,1
+9590,STR,Aston Martin,3,Green flag,40,MEDIUM,4,50,SOFT,Stay out,,,,,,0
+9590,MAG,Haas F1 Team,1,Green flag,4,MEDIUM,3,14,HARD,Pit,27,23,32,HARD,-13,0
+9590,ALB,Williams,1,Green flag,7,MEDIUM,6,17,HARD,Pit,28,23,32,HARD,-11,0
+9590,ZHO,Kick Sauber,1,Green flag,5,MEDIUM,5,15,HARD,Pit,27,22,32,HARD,-12,0
+9590,HUL,Haas F1 Team,1,Green flag,2,MEDIUM,1,5,HARD,Pit,28,23,32,HARD,-23,0
+9590,HUL,Haas F1 Team,2,Green flag,22,HARD,16,32,HARD,Stay out,,,,,,0
+9590,OCO,Alpine,1,Green flag,21,HARD,20,31,MEDIUM,Pit,26,22,31,MEDIUM,5,1
+9590,COL,Williams,1,Green flag,6,MEDIUM,5,16,HARD,Pit,27,23,32,HARD,-11,0
+9590,HAM,Mercedes,1,Green flag,5,MEDIUM,4,15,HARD,Pit,28,23,32,HARD,-13,0
+9590,HAM,Mercedes,2,Green flag,27,HARD,11,37,HARD,Stay out,,,,,,0
+9590,SAI,Ferrari,1,Green flag,9,MEDIUM,8,19,HARD,Pit,27,23,32,HARD,-8,0
+9590,RUS,Mercedes,1,Green flag,2,MEDIUM,1,11,HARD,Pit,28,23,32,HARD,-17,0
+9590,RUS,Mercedes,2,Green flag,23,HARD,11,33,HARD,Stay out,,,,,,0
+9590,BOT,Kick Sauber,1,Green flag,23,HARD,23,33,MEDIUM,Pit,26,23,31,MEDIUM,7,0
+9590,PIA,McLaren,1,Green flag,6,MEDIUM,5,16,HARD,Pit,27,23,32,HARD,-11,0
+9590,PIA,McLaren,2,Green flag,28,HARD,11,38,HARD,Stay out,,,,,,0
+9636,VER,Red Bull Racing,1,RED,22,INTERMEDIATE,21,32,INTERMEDIATE,Stay out,,,,,,0
+9636,NOR,McLaren,1,VSC,18,INTERMEDIATE,20,28,INTERMEDIATE,Stay out,,,,,,0
+9636,NOR,McLaren,2,RED,30,INTERMEDIATE,5,32,INTERMEDIATE,Stay out,,,,,,0
+9636,GAS,Alpine,1,RED,22,INTERMEDIATE,21,32,INTERMEDIATE,Stay out,,,,,,0
+9636,PER,Red Bull Racing,1,VSC,17,INTERMEDIATE,16,27,WET,Stay out,,,,,,0
+9636,ALO,Aston Martin,1,VSC,17,INTERMEDIATE,16,27,INTERMEDIATE,Stay out,,,,,,0
+9636,ALO,Aston Martin,2,RED,29,INTERMEDIATE,4,32,INTERMEDIATE,Stay out,,,,,,0
+9636,LEC,Ferrari,1,Green flag,14,INTERMEDIATE,15,24,INTERMEDIATE,Stay out,,,,,,0
+9636,LEC,Ferrari,2,RED,26,INTERMEDIATE,4,32,INTERMEDIATE,Stay out,,,,,,0
+9636,TSU,RB,1,VSC,18,INTERMEDIATE,20,28,WET,Stay out,,,,,,0
+9636,ZHO,Kick Sauber,1,VSC,17,INTERMEDIATE,16,27,INTERMEDIATE,Stay out,,,,,,0
+9636,ZHO,Kick Sauber,2,VSC,28,INTERMEDIATE,0,28,WET,Stay out,,,,,,0
+9636,ZHO,Kick Sauber,4,RED,32,INTERMEDIATE,0,32,INTERMEDIATE,Stay out,,,,,,0
+9636,HUL,Haas F1 Team,1,Green flag,15,INTERMEDIATE,14,25,INTERMEDIATE,Stay out,,,,,,0
+9636,HUL,Haas F1 Team,2,VSC,27,INTERMEDIATE,1,27,WET,Stay out,,,,,,0
+9636,LAW,RB,1,VSC,18,INTERMEDIATE,20,28,WET,Stay out,,,,,,0
+9636,OCO,Alpine,1,RED,22,INTERMEDIATE,23,32,INTERMEDIATE,Stay out,,,,,,0
+9636,COL,Williams,1,Green flag,16,INTERMEDIATE,15,26,INTERMEDIATE,Stay out,,,,,,0
+9636,COL,Williams,2,RED,28,INTERMEDIATE,1,30,INTERMEDIATE,Stay out,,,,,,0
+9636,HAM,Mercedes,1,VSC,17,INTERMEDIATE,16,27,INTERMEDIATE,Stay out,,,,,,0
+9636,HAM,Mercedes,2,RED,29,INTERMEDIATE,1,32,INTERMEDIATE,Stay out,,,,,,0
+9636,BEA,Haas F1 Team,1,VSC,17,INTERMEDIATE,16,27,INTERMEDIATE,Stay out,,,,,,0
+9636,BEA,Haas F1 Team,2,RED,29,INTERMEDIATE,1,32,INTERMEDIATE,Stay out,,,,,,0
+9636,SAI,Ferrari,1,VSC,17,INTERMEDIATE,16,27,INTERMEDIATE,Stay out,,,,,,0
+9636,SAI,Ferrari,2,RED,29,INTERMEDIATE,1,32,INTERMEDIATE,Stay out,,,,,,0
+9636,RUS,Mercedes,1,VSC,18,INTERMEDIATE,20,28,INTERMEDIATE,Stay out,,,,,,0
+9636,RUS,Mercedes,2,RED,30,INTERMEDIATE,4,32,INTERMEDIATE,Stay out,,,,,,0
+9636,BOT,Kick Sauber,1,RED,22,INTERMEDIATE,21,32,INTERMEDIATE,Stay out,,,,,,0
+9636,PIA,McLaren,1,VSC,17,INTERMEDIATE,19,27,INTERMEDIATE,Stay out,,,,,,0
+9636,PIA,McLaren,2,RED,29,INTERMEDIATE,5,32,INTERMEDIATE,Stay out,,,,,,0
+9662,VER,Red Bull Racing,1,Green flag,19,MEDIUM,18,29,HARD,Pit,23,20,26,HARD,6,0
+9662,NOR,McLaren,1,Green flag,16,MEDIUM,15,26,HARD,Pit,23,20,26,HARD,3,1
+9662,GAS,Alpine,1,Green flag,4,MEDIUM,3,14,HARD,Pit,23,20,26,HARD,-9,0
+9662,ALO,Aston Martin,1,Green flag,3,MEDIUM,3,13,HARD,Pit,23,20,26,HARD,-10,0
+9662,ALO,Aston Martin,2,Green flag,27,HARD,14,37,HARD,Pit,39,36,42,MEDIUM,-2,1
+9662,LEC,Ferrari,1,Green flag,10,MEDIUM,9,20,HARD,Pit,23,20,26,HARD,-3,1
+9662,STR,Aston Martin,1,Green flag,2,MEDIUM,2,11,HARD,Pit,23,20,26,HARD,-12,0
+9662,STR,Aston Martin,2,Green flag,22,HARD,11,32,HARD,Pit,39,36,42,MEDIUM,-7,0
+9662,MAG,Haas F1 Team,1,Green flag,2,MEDIUM,1,12,HARD,Pit,23,20,26,HARD,-11,0
+9662,MAG,Haas F1 Team,2,Green flag,19,HARD,6,29,HARD,Pit,39,36,42,MEDIUM,-10,0
+9662,MAG,Haas F1 Team,3,Green flag,30,HARD,0,30,SOFT,Stay out,,,,,,0
+9662,MAG,Haas F1 Team,4,Green flag,45,SOFT,14,55,SOFT,Pit,45,45,45,MEDIUM,10,0
+9662,TSU,RB,1,Green flag,12,MEDIUM,11,22,HARD,Pit,23,20,26,HARD,-1,1
+9662,ALB,Williams,1,Green flag,2,MEDIUM,1,12,HARD,Pit,23,20,26,HARD,-11,0
+9662,ZHO,Kick Sauber,1,Green flag,2,MEDIUM,1,12,HARD,Pit,23,20,26,HARD,-11,0
+9662,ZHO,Kick Sauber,2,Green flag,29,HARD,16,39,HARD,Pit,39,36,42,MEDIUM,0,1
+9662,HUL,Haas F1 Team,1,Green flag,3,MEDIUM,2,13,HARD,Pit,23,20,26,HARD,-10,0
+9662,LAW,RB,1,Green flag,13,MEDIUM,12,23,HARD,Pit,23,20,26,HARD,0,1
+9662,LAW,RB,2,Green flag,24,HARD,0,24,HARD,Stay out,,,,,,0
+9662,LAW,RB,3,Green flag,26,HARD,2,29,HARD,Stay out,,,,,,0
+9662,COL,Williams,1,VSC,2,MEDIUM,1,3,HARD,Pit,23,20,26,HARD,-20,0
+9662,HAM,Mercedes,1,Green flag,24,HARD,23,34,MEDIUM,Pit,36,33,39,MEDIUM,-2,1
+9662,SAI,Ferrari,1,Green flag,15,MEDIUM,14,25,HARD,Pit,23,20,26,HARD,2,1
+9662,DOO,Alpine,1,Green flag,12,MEDIUM,11,22,HARD,Pit,23,20,26,HARD,-1,1
+9662,RUS,Mercedes,1,Green flag,16,MEDIUM,16,26,HARD,Pit,23,20,26,HARD,3,1
+9662,BOT,Kick Sauber,1,Green flag,2,MEDIUM,1,6,HARD,Pit,23,20,26,HARD,-17,0
+9662,PIA,McLaren,1,Green flag,2,MEDIUM,1,4,HARD,Pit,23,20,26,HARD,-19,0
+9662,PIA,McLaren,2,Green flag,22,HARD,17,32,HARD,Pit,31,28,35,HARD,1,1
