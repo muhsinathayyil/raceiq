@@ -63,7 +63,12 @@ The best lap minimises that total, and the **window** is every lap within 1 s of
 
 - **Data quality:** 6 races, 48 checks, 0 failures. Warnings are kept visible, e.g. retired cars with one extra partial lap.
 - **Tests:** 18 passing (`pytest`)
-- **Evaluation:** 10/10 tool choice, 10/10 grounded, 10/10 correct (offline mode). Run `python -m eval.run_eval` to score the LLM mode.
+- **Evaluation (10 questions):**
+  - Offline mode: 10/10 tool choice, 10/10 grounded, 10/10 correct.
+  - LLM mode (Azure OpenAI gpt-4.1-mini, Dec 2026): 10/10 tool choice, 8/10 grounded, 8/10 correct.
+  - What the LLM misses showed: two correct answers failed exact-word matching ("should not have pitted" vs "Stay out"; the rule explained without the article number). The grounding check flagged one number the model calculated itself (a lap-time difference) and two fine amounts that were not in the tool output.
+  - Next steps: accept simple calculations in the grounding check, require article numbers in rule answers, and score meaning with an LLM judge instead of exact words.
+  - Run `python -m eval.run_eval` (LLM mode, needs Azure settings) or `python -m eval.run_eval --offline`.
 
 ## Run it locally
 
